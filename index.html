@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+      <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container-header">
+
+          <!-- Título -->
+            <h1 class="logo">Blog</h1>
+
+            <!-- navbar -->
+            <nav class="nav" aria-label="Menu principal">
+              <ul class="nav__list">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="listagem.html">Páginas</a></li>
+                <li><a href="destaques.html">Destaques</a></li>
+                <li><a href="#">Assinar</a></li>
+                <li><a href="#">Admin</a></li>
+              </ul>
+            </nav>
+
+            
+
+
+
+            <!-- barra de pesquisa -->
+            <form class="search-form" role="search" aria-label="Busca">
+              <input type="search" placeholder="Buscar..." aria-label="Buscar conteúdo">
+              <button type="submit">Buscar</button>
+              <button type="button" class="btn-outline">Entrar</button>
+            </form>
+        </div>
+    </header>
+
+<!-- Container principal com seções -->
+    <main class="main container">
+<!-- Seção de introdução -->
+    <section class="intro">
+      <div>
+        <h2>Tópicos de interesse</h2>
+        <p>Descubra conteúdos por categorias, postagens em destaque e escolhas do editor.</p>
+        <div class="intro__buttons">
+          <button class="btn-primary">Explorar categorias</button>
+          <button class="btn-outline">Assine</button>
+        </div>
+      </div>
+      <div class="intro__image" aria-hidden="true"></div>
+    </section>
+
+<!-- Seção de categorias populares -->
+    <section class="categories">
+      <h3>Categorias Populares</h3>
+      <div class="category-grid">
+        <div class="category-card">Work</div>
+        <div class="category-card">Books</div>
+        <div class="category-card">Techno</div>
+      </div>
+    </section>
+<!-- Seção com todas as categorias divididas -->
+    <section class="categories all">
+      <h3>Todas as Categorias</h3>
+      <div class="category-grid">
+        <div>Negócios</div>
+        <div>Techno</div>
+        <div>Produtividade</div>
+        <div>Filmes</div>
+        <div>Lifestyle</div>
+        <div>Educação</div>
+        <div>Mailing</div>
+        <div>eCommerce</div>
+        <div>Alimentação</div>
+        <div>Social</div>
+      </div>
+    </section>
+
+<!-- Seção com postagens em destaque, divididas por article -->
+    <section class="posts">
+      <h3>Postagens em Destaque</h3>
+      <div class="posts__grid">
+        <article class="post-card">
+          <img src="assets/placeholder-post.png" alt="Imagem da postagem">
+          <div>
+            <p class="meta">13 Out 2025 · Destaque</p>
+            <h4>Erros de Design que Todos Devem Evitar</h4>
+            <p class="time">3min de leitura</p>
+          </div>
+        </article>
+
+        <article class="post-card">
+          <img src="assets/placeholder-post.png" alt="Imagem da postagem">
+          <div>
+            <p class="meta">13 Out 2025 · Destaque</p>
+            <h4>As Maiores Empresas por Receita</h4>
+            <p class="time">3min de leitura</p>
+          </div>
+        </article>
+
+        <aside class="editor-choices">
+          <h4>Escolhas do Editor</h4>
+          <ul>
+            <li>O uso negativo da internet</li>
+            <li>O segredo do brainstorm</li>
+            <li>Escalar pra pequenos negócios</li>
+            <li>O futuro do trabalho remoto</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+    
+<!-- Rodapé com outras páginas -->
+  <footer class="footer">
+    <div class="container footer__tags">
+      <button>Instagram</button>
+      <button>Work</button>
+      <button>Bags</button>
+      <button>Lamp</button>
+      <button>Books</button>
+    </div>
+    <p class="footer__copy">&copy; Blog 2025 </p>
+  </footer>
+
+</body>
+</html>

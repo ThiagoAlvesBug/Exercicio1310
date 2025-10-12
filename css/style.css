@@ -1,0 +1,265 @@
+:root {
+  /* Cores */
+  --color-primary: #DC143C;
+  --color-secondary: #fccbd5;
+  --color-text: #ffffff;
+  --color-muted: #19183B;
+  --color-bg: #37353E;
+
+  /* Tipografia */
+  --font-h1: 2.5rem;
+  --font-h2: 2rem;
+  --font-h3: 1.5rem;
+  --font-body: 1rem;
+  --font-small: 0.875rem;
+
+  /* Espaçamento */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 3rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+}
+
+/* Containers */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 2rem  auto;
+}
+
+/* Header */
+.header {
+  background: var(--color-bg);
+  border-bottom: 3px solid #535358;
+  padding: 1rem 2.5rem;
+}
+
+.header__content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+}
+
+.logo {
+  font-size: var(--font-h1);
+  color: var(--color-primary);
+}
+
+.nav__list {
+  display: flex;
+  gap: var(--space-md);
+  list-style: none;
+}
+
+.nav__list a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.nav__list a:hover {
+  color: var(--color-primary);
+}
+
+/* Busca */
+.search-form {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.search-form input {
+  padding: 0.4rem 0.8rem;
+  border: 3px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Botões */
+button, .btn-primary, .btn-outline {
+  cursor: pointer;
+  font-size: var(--font-body);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #94001e;
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+}
+
+.btn-outline:hover {
+  background: var(--color-secondary);
+}
+
+/* Seções */
+.intro {
+  display: grid;
+  gap: 5rem;
+  align-items: center;
+  margin: 3rem 0;
+}
+
+.intro__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.category-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.2rem;
+}
+
+.category-card, .category-grid div {
+  border: 2px solid #ddd;
+  padding: 1rem 4rem;
+  border-radius: 8px;
+  text-align: center;
+  background: #DC143C;
+}
+
+.posts__grid {
+  display: grid;
+  gap: 4rem;
+  margin-top: 2rem;
+}
+
+.post-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  border: 1px solid #eee;
+  padding: var(--space-md);
+  border-radius: 8px;
+}
+
+.editor-choices {
+  border: 1px solid #eee;
+  padding: var(--space-md);
+  border-radius: 8px;
+}
+
+/* Rodapé */
+.footer {
+  background: #fafafa;
+  padding: var(--space-lg) 0;
+  margin-top: var(--space-xl);
+  text-align: center;
+  color: var(--color-muted);
+}
+
+.footer__tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+/* Responsividade */
+@media (min-width: 768px) {
+  .intro {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .posts__grid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .nav__list {
+    gap: var(--space-lg);
+  }
+
+  .category-grid {
+    justify-content: flex-start;
+  }
+}
+
+/* ===== Listagem e Destaques ===== */
+.category-header {
+  margin-top: var(--space-xl);
+  margin-bottom: var(--space-md);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.filters .active {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.post-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.post-grid .post-card {
+  border: 1px solid #eee;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  padding: var(--space-md);
+}
+
+.post-grid img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  background: #f2f2f2;
+}
+
+.load-more {
+  text-align: center;
+  margin-top: var(--space-xl);
+}
+
+/* Grid para telas maiores */
+@media (min-width: 768px) {
+  .post-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .post-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
