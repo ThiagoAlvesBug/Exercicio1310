@@ -1,18 +1,38 @@
-# Projeto Interface Web
+- Uma pagina HTML para cada tela do PDF (13 no total).
 
-## Telas
- Home
- Listagem
- Detalhe
+- Um único arquivo styles.css, com variáveis para cores e espaçamento.
 
-## Layout
- Mobile-first com CSS Grid e Flexbox.
- Paleta de cores baseada em tons neutros.
+- Usar CSS moderno, com Grid e Flexbox para compor o Layout.
 
-## Breakpoints
- 480px, 768px, 1024px
+- Imagens e placeholders em uma pasta Assets/.
 
-## Acessibilidade
- Contraste 4.5:1
- Foco visível em links e botões
- Labels associadas a inputs
+- Arquivo README.md com:
+{ Listagem de telas implementadas }
+{ Decisões de Layout }
+{ Breakpoints utilizados }
+{ Observações de acessibilidade }
+
+- Entrega deverá ser feita via GitHub, com repositório público.
+
+Obrigatório:
+
+- Usar Header, Nav, Main, Section, Article, Aside, Footer.
+
+- Fazer uso de hierarquia nos títulos, com h1, h2, h3...
+
+- Usar Grid ou Flexbox. (NÃO USAR TABELAS PARA LAYOUT)
+
+- Estados de interação visíveis: :hover, :focus, :disabled, :active.
+
+- Uso no CSS:
+:root {
+ --space-xs: 0.25rem;
+ --space-sm: 0.5rem;
+ --space-md: 1rem;
+ --space-lg: 1.5rem;
+ --space-xl: 2rem;
+}
+.section {
+ padding: var(--space-lg);
+ margin-bottom: var(--space-xl);
+}
